@@ -1,1 +1,303 @@
-<!-- página inicial -->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libris | Livraria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Libris.</h1>
+    <span>O UNIVERSO DOS LIVROS</span>
+</header>
+
+<div class="tabs">
+
+    <input type="radio" name="aba" id="gestao" checked>
+    <input type="radio" name="aba" id="loja">
+
+    <nav class="tab-menu">
+        <label for="gestao">▤ Gestão</label>
+        <label for="loja">▣ Loja Virtual</label>
+    </nav>
+
+    <!-- ÁREA DE GESTÃO -->
+
+    <div class="pagina pagina-gestao">
+
+        <div class="welcome">
+            <h2>Painel administrativo</h2>
+            <p>Gerencie sua livraria de maneira simples e organizada.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <p>Livros cadastrados</p>
+                <h2>128</h2>
+            </div>
+
+            <div class="card">
+                <p>Clientes registrados</p>
+                <h2>86</h2>
+            </div>
+
+            <div class="card">
+                <p>Vendas realizadas</p>
+                <h2>245</h2>
+            </div>
+
+            <div class="card">
+                <p>Livros em estoque</p>
+                <h2>532</h2>
+            </div>
+
+        </div>
+
+        <section id="cadastro">
+            <h2>＋ Cadastro de produtos</h2>
+
+            <form>
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label>Título do livro</label>
+                        <input type="text" placeholder="Nome do livro">
+                    </div>
+
+                    <div class="campo">
+                        <label>Autor</label>
+                        <input type="text" placeholder="Nome do autor">
+                    </div>
+
+                    <div class="campo">
+                        <label>Preço de custo</label>
+                        <input type="number" placeholder="R$ 0,00">
+                    </div>
+
+                    <div class="campo">
+                        <label>Preço de venda</label>
+                        <input type="number" placeholder="R$ 0,00">
+                    </div>
+
+                    <div class="campo">
+                        <label>Estoque</label>
+                        <input type="number" placeholder="Quantidade">
+                    </div>
+
+                </div>
+
+                <button type="button">Cadastrar produto</button>
+            </form>
+        </section>
+
+        <section id="clientes">
+            <h2>♙ Cadastro de clientes</h2>
+
+            <form>
+                <div class="form-grid">
+
+                    <div class="campo">
+                        <label>Nome completo</label>
+                        <input type="text" placeholder="Nome do cliente">
+                    </div>
+
+                    <div class="campo">
+                        <label>Telefone</label>
+                        <input type="tel" placeholder="(00) 00000-0000">
+                    </div>
+
+                    <div class="campo">
+                        <label>E-mail</label>
+                        <input type="email" placeholder="email@exemplo.com">
+                    </div>
+
+                </div>
+
+                <button type="button">Cadastrar cliente</button>
+            </form>
+        </section>
+
+        <section id="estoque">
+            <h2>▤ Controle de estoque</h2>
+
+            <div class="tabela">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Livro</th>
+                            <th>Autor</th>
+                            <th>Custo</th>
+                            <th>Venda</th>
+                            <th>Estoque</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Dom Casmurro</td>
+                            <td>Machado de Assis</td>
+                            <td>R$ 20,00</td>
+                            <td>R$ 35,00</td>
+                            <td><span class="estoque">25 unidades</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>O Pequeno Príncipe</td>
+                            <td>Antoine de Saint-Exupéry</td>
+                            <td>R$ 18,00</td>
+                            <td>R$ 32,00</td>
+                            <td><span class="estoque">18 unidades</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>É Assim que Acaba</td>
+                            <td>Colleen Hoover</td>
+                            <td>R$ 25,00</td>
+                            <td>R$ 45,00</td>
+                            <td><span class="estoque">12 unidades</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Harry Potter</td>
+                            <td>J.K. Rowling</td>
+                            <td>R$ 30,00</td>
+                            <td>R$ 55,00</td>
+                            <td><span class="estoque">32 unidades</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="relatorio">
+            <h2>▥ Relatório financeiro</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <p>Total vendido</p>
+                    <h2>R$ 8.450,00</h2>
+                </div>
+
+                <div class="card">
+                    <p>Lucro total</p>
+                    <h2>R$ 3.250,00</h2>
+                </div>
+
+                <div class="card">
+                    <p>Vendas do mês</p>
+                    <h2>R$ 2.180,00</h2>
+                </div>
+
+                <div class="card">
+                    <p>Produtos vendidos</p>
+                    <h2>245</h2>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- ÁREA DA LOJA VIRTUAL -->
+
+    <div class="pagina pagina-loja">
+
+        <div class="loja-banner">
+            <div>
+                <span>SEU PRÓXIMO CAPÍTULO COMEÇA AQUI</span>
+                <h2>Encontre histórias<br>que ficam com você.</h2>
+                <p>Explore nossa seleção especial de livros.</p>
+            </div>
+        </div>
+
+        <div class="loja-titulo">
+            <div>
+                <h2>Explore nossa biblioteca</h2>
+                <p>Livros selecionados especialmente para você.</p>
+            </div>
+            <span>CATÁLOGO LIBRIS</span>
+        </div>
+
+        <div class="produtos">
+
+            <article class="produto">
+                <div class="capa capa-1">
+                    <span>LITERATURA</span>
+                    <h3>DOM<br>CASMURRO</h3>
+                    <small>Machado de Assis</small>
+                </div>
+                <div class="produto-info">
+                    <h3>Dom Casmurro</h3>
+                    <p>Machado de Assis</p>
+                    <strong>R$ 35,00</strong>
+                    <span class="disponivel">Em estoque</span>
+                    <button type="button">Comprar agora</button>
+                </div>
+            </article>
+
+            <article class="produto">
+                <div class="capa capa-2">
+                    <span>CLÁSSICO</span>
+                    <h3>O PEQUENO<br>PRÍNCIPE</h3>
+                    <small>Antoine de Saint-Exupéry</small>
+                </div>
+                <div class="produto-info">
+                    <h3>O Pequeno Príncipe</h3>
+                    <p>Antoine de Saint-Exupéry</p>
+                    <strong>R$ 32,00</strong>
+                    <span class="disponivel">Em estoque</span>
+                    <button type="button">Comprar agora</button>
+                </div>
+            </article>
+
+            <article class="produto">
+                <div class="capa capa-3">
+                    <span>ROMANCE</span>
+                    <h3>É ASSIM<br>QUE ACABA</h3>
+                    <small>Colleen Hoover</small>
+                </div>
+                <div class="produto-info">
+                    <h3>É Assim que Acaba</h3>
+                    <p>Colleen Hoover</p>
+                    <strong>R$ 45,00</strong>
+                    <span class="disponivel">Em estoque</span>
+                    <button type="button">Comprar agora</button>
+                </div>
+            </article>
+
+            <article class="produto">
+                <div class="capa capa-4">
+                    <span>FANTASIA</span>
+                    <h3>HARRY<br>POTTER</h3>
+                    <small>J.K. Rowling</small>
+                </div>
+                <div class="produto-info">
+                    <h3>Harry Potter</h3>
+                    <p>J.K. Rowling</p>
+                    <strong>R$ 55,00</strong>
+                    <span class="disponivel">Em estoque</span>
+                    <button type="button">Comprar agora</button>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="loja-final">
+            <h2>Libris.</h2>
+            <p>Mais que uma livraria, um mundo de possibilidades.</p>
+            <span>© 2026 Libris - Todos os direitos reservados.</span>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
