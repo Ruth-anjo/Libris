@@ -1,0 +1,475 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f1eb;
+    color: #332d2a;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: #492d39;
+    color: white;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+header span {
+    color: #e5c7b4;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+/* ABAS */
+
+.tabs {
+    width: 100%;
+}
+
+.tabs input {
+    display: none;
+}
+
+.tab-menu {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+    border-bottom: 1px solid #eadfd8;
+}
+
+.tab-menu label {
+    padding: 13px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #754657;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tab-menu label:hover {
+    background: #f5e9e5;
+}
+
+#gestao:checked ~ .tab-menu label[for="gestao"],
+#loja:checked ~ .tab-menu label[for="loja"] {
+    background: #492d39;
+    color: white;
+}
+
+.pagina {
+    display: none;
+    padding: 35px;
+}
+
+#gestao:checked ~ .pagina-gestao {
+    display: block;
+}
+
+#loja:checked ~ .pagina-loja {
+    display: block;
+}
+
+/* GESTÃO */
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #827773;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    border: 1px solid #eadfd8;
+}
+
+.card p {
+    color: #827773;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #754657;
+    font-size: 25px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+    border: 1px solid #eadfd8;
+}
+
+section h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 22px;
+    color: #492d39;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo input {
+    padding: 13px;
+    border: 1px solid #ded3cd;
+    border-radius: 7px;
+    outline: none;
+    width: 100%;
+}
+
+.campo input:focus {
+    border-color: #754657;
+}
+
+button {
+    background: #754657;
+    color: white;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #492d39;
+}
+
+.tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee5df;
+    font-size: 14px;
+}
+
+th {
+    color: #754657;
+    background: #f8f3ef;
+}
+
+.estoque {
+    background: #e5f1e6;
+    color: #397346;
+    padding: 6px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+/* RELATÓRIO */
+
+.relatorio {
+    background: #492d39;
+}
+
+.relatorio h2 {
+    color: white;
+}
+
+.relatorio .card {
+    background: #60404c;
+    border: none;
+}
+
+.relatorio .card p {
+    color: #e7d6d0;
+}
+
+.relatorio .card h2 {
+    color: #f2d2bb;
+}
+
+/* LOJA VIRTUAL */
+
+.loja-banner {
+    background: #492d39;
+    color: white;
+    padding: 65px 50px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    background-image: linear-gradient(90deg, #492d39, #795362);
+}
+
+.loja-banner span {
+    color: #e5c7b4;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.loja-banner h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.loja-banner p {
+    color: #eee0d8;
+}
+
+.loja-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.loja-titulo h2 {
+    font-family: Georgia, serif;
+    color: #492d39;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.loja-titulo p {
+    color: #827773;
+}
+
+.loja-titulo span {
+    color: #754657;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.produto {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eadfd8;
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #492d391c;
+}
+
+/* CAPAS DOS LIVROS */
+
+.capa {
+    height: 230px;
+    margin: 18px;
+    border-radius: 5px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    color: white;
+    box-shadow: 4px 5px 10px #00000025;
+}
+
+.capa span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.capa h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.capa small {
+    font-size: 10px;
+}
+
+.capa-1 {
+    background: linear-gradient(140deg, #60404c, #251e29);
+}
+
+.capa-2 {
+    background: linear-gradient(140deg, #a77d51, #493a32);
+}
+
+.capa-3 {
+    background: linear-gradient(140deg, #a65d6d, #512d42);
+}
+
+.capa-4 {
+    background: linear-gradient(140deg, #344d55, #172b3a);
+}
+
+.produto-info {
+    padding: 5px 20px 22px;
+}
+
+.produto-info h3 {
+    color: #492d39;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.produto-info p {
+    font-size: 13px;
+    color: #827773;
+    margin-bottom: 15px;
+}
+
+.produto-info strong {
+    display: block;
+    font-size: 21px;
+    color: #754657;
+    margin-bottom: 12px;
+}
+
+.disponivel {
+    display: block;
+    color: #397346;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.produto-info button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* RODAPÉ DA LOJA */
+
+.loja-final {
+    background: #492d39;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 50px;
+    border-radius: 12px;
+}
+
+.loja-final h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.loja-final p {
+    color: #e5c7b4;
+    margin-bottom: 18px;
+}
+
+.loja-final span {
+    font-size: 12px;
+    color: #cdb8b2;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 950px) {
+    .cards,
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        padding: 20px;
+    }
+
+    header span {
+        font-size: 9px;
+    }
+
+    .pagina {
+        padding: 18px;
+    }
+
+    .tab-menu {
+        gap: 5px;
+    }
+
+    .tab-menu label {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .cards,
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .loja-banner {
+        padding: 40px 22px;
+    }
+
+    .loja-banner h2 {
+        font-size: 30px;
+    }
+
+    .loja-titulo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
